@@ -65,6 +65,7 @@ for details on registration and commodity codes):
 - [USAspending API](https://api.usaspending.gov/) — free REST API for federal award data.
 - [SAM.gov API](https://open.gsa.gov/api/) — entity, opportunity, and exclusion data.
 - [Data.gov Procurement](https://catalog.data.gov/dataset?q=procurement) — assorted open procurement datasets.
+- [US federal facilities opportunity snapshot](https://github.com/kackupa/getcontractalerts-public-data/tree/main/us-federal-snapshots/20261128T212436Z) — free CSV/JSON snapshot of 44 SAM.gov janitorial, HVAC and landscaping solicitations on November 28, 2026, with official notice links, schema, checksums and [bid-review worksheets](https://github.com/kackupa/getcontractalerts-public-data/tree/main/worksheets).
 - [Civic AI open data client](https://github.com/puremetall/civiccontracts-data) — Python + TypeScript client wrapping public contract data.
 
 ## Small Business & Set-Aside Programs
