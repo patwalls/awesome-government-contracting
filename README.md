@@ -86,6 +86,7 @@ for details on registration and commodity codes):
 - [Civic AI](https://www.civiccontracts.com) — search federal, state, and local opportunities in plain English with alerts.
 - [SAM.gov](https://sam.gov) — official registration and opportunity search.
 - [beta.SAM legacy resources](https://open.gsa.gov/) — GSA open technology and APIs.
+- [Bid deadline calculator (Bidbacker)](https://bidbacker.com/bid-deadline-calculator?utm_source=awesomegovcontracting&utm_medium=github&utm_campaign=bidbacker) - enter the bid date, question deadline and pre-bid meeting to see working days left to price the job, with a calendar file of the dates.
 
 ## Learning Resources
 
