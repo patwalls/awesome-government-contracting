@@ -84,6 +84,8 @@ for details on registration and commodity codes):
 ## Tools
 
 - [Civic AI](https://www.civiccontracts.com) — search federal, state, and local opportunities in plain English with alerts.
+- [RFP Go/No-Go Calculator](https://cvwstmn.github.io/rfp-go-no-go-calculator/) — free, in-browser scorecard for deciding whether to bid on a solicitation.
+- [RFP Shredder](https://cvwstmn.github.io/rfp-go-no-go-calculator/shredder/) — free, in-browser tool that extracts requirements from an RFP (PDF, Word or text) into a compliance-matrix CSV; nothing is uploaded.
 - [SAM.gov](https://sam.gov) — official registration and opportunity search.
 - [beta.SAM legacy resources](https://open.gsa.gov/) — GSA open technology and APIs.
 
