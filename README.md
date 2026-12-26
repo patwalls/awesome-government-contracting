@@ -73,6 +73,7 @@ for details on registration and commodity codes):
 - [VA Vets First / SDVOSB](https://www.va.gov/osdbu/) — veteran-owned small business programs.
 - [Dynamic Small Business Search (DSBS)](https://web.sba.gov/pro-net/search/dsp_dsbs.cfm) — searchable directory of small businesses.
 - [Set-asides explained](https://www.civiccontracts.com/blog/federal-set-asides-explained) — plain-English breakdown of the major programs.
+- [Cert Keep](https://certkeep.turleydesigns.com/?utm_source=github-patwalls&utm_medium=directory) - Look up a small firm's SBA certification end dates by UEI or name, and the day its renewal window opens.
 
 ## Codes & Classification
 
