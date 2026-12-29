@@ -62,6 +62,7 @@ for details on registration and commodity codes):
 
 ## Open Datasets & APIs
 
+- [Alertadata United States datasets](https://alertadata.com/datasets/united-states-data) — Normalized US federal contract awards from USAspending.gov and procurement records from five city and state portals, plus US job postings and building permits; free evaluation samples are linked from the page, and the full files and API are paid.
 - [USAspending API](https://api.usaspending.gov/) — free REST API for federal award data.
 - [SAM.gov API](https://open.gsa.gov/api/) — entity, opportunity, and exclusion data.
 - [Data.gov Procurement](https://catalog.data.gov/dataset?q=procurement) — assorted open procurement datasets.
