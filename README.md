@@ -93,6 +93,7 @@ for details on registration and commodity codes):
 - [Contract vehicles 101 (GSA Schedule, GWAC, IDIQ, BPA)](https://www.civiccontracts.com/blog/contract-vehicles-101)
 - [Federal vs state vs local contracting](https://www.civiccontracts.com/blog/federal-vs-state-vs-local-contracting)
 - [Government contracting glossary](https://www.civiccontracts.com/blog/government-contracting-glossary)
+- [How to pull SAM.gov contract opportunities and Grants.gov grants into a spreadsheet](https://github.com/Git2TheChoppa/public-data-desk-examples/blob/main/guides/sam-gov-contracts-and-grants-gov-to-spreadsheet.md) - free guide with a Python script using the official APIs or the SAM.gov daily extract.
 
 ## Guides
 
